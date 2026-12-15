@@ -1,0 +1,5 @@
+{
+  "shortName": "Patina",
+  "knobs": [{"key": "magnitude", "label": "Amount"}, {"key": "age", "label": "Age"}, {"key": "mix", "label": "Mix"}],
+  "shiftKnobs": [{"key": "era", "label": "Era"}, {"key": "tone_tilt", "label": "Tilt"}, {"key": "output", "label": "Output"}]
+}
